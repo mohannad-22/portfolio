@@ -1,0 +1,118 @@
+@keyframes robot-welcome {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  50% {
+    transform: translateX(10%);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.robot {
+  animation: robot-welcome 1s ease-in-out forwards;
+}
+
+@keyframes product-appear {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.product {
+  animation: product-appear 0.5s ease-in-out forwards;
+}
+
+@keyframes glowing {
+  0% {
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(255, 255, 255, 1);
+  }
+  100% {
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+  }
+}
+
+.glow {
+  animation: glowing 1.5s infinite alternate;
+}
+
+@keyframes data-wave {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.data-wave {
+  animation: data-wave 1s ease-in-out infinite;
+}
+
+@keyframes funnel-collapse {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(0);
+  }
+}
+
+.funnel {
+  animation: funnel-collapse 0.5s ease-in-out forwards;
+}
+
+@keyframes chat-flow {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.chat-bubble {
+  animation: chat-flow 0.5s ease-in-out forwards;
+}
+
+@keyframes timeline-extend {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+.timeline {
+  animation: timeline-extend 1s ease-in-out forwards;
+}
+
+@keyframes network-zoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.2);
+  }
+}
+
+.network {
+  animation: network-zoom 1s ease-in-out forwards;
+}

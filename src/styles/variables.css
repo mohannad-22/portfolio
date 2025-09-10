@@ -1,0 +1,11 @@
+:root {
+    --background-color: #1a1a1a;
+    --primary-color: #00ffff; /* Cyan */
+    --secondary-color: #ff00ff; /* Magenta */
+    --accent-color: #ff7f00; /* Orange */
+    --text-color: #ffffff;
+    --header-footer-bg: #222222;
+    --button-hover-color: #00bfff; /* Deep Sky Blue */
+    --spark-color: #ffff00; /* Yellow */
+    --neon-glow: rgba(0, 255, 255, 0.5);
+}
